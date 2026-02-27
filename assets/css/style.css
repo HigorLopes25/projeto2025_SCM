@@ -1,0 +1,263 @@
+/* ===== RESET & BASE ===== */
+* {
+  box-sizing: border-box;
+  font-family: 'Montserrat', sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f5f6fa;
+  color: #1f2937;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ===== LAYOUT ===== */
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar {
+  width: 260px;
+  background: #ffffff;
+  padding: 28px 24px;
+  border-right: 1px solid #e5e7eb;
+}
+
+.sidebar h1 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 36px;
+  color: #111827;
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.menu a {
+  display: flex;
+  align-items: center;
+  padding: 12px 14px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #4b5563;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.menu a:hover {
+  background: #f1f5ff;
+  color: #ca6438;
+}
+
+.menu a.active {
+  background: #eef2ff;
+  color: #4338ca;
+  font-weight: 600;
+}
+
+/* ===== MAIN ===== */
+.main {
+  flex: 1;
+  padding: 36px 42px;
+}
+
+/* ===== HEADER ===== */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+}
+
+.header h2 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #111827;
+}
+
+/* ===== BOTÕES ===== */
+.btn-primary {
+  background: #4f46e5;
+  color: #ffffff;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.btn-primary:hover {
+  background: #4338ca;
+  transform: translateY(-1px);
+}
+
+.btn-secondary {
+  margin-top: 18px;
+  background: #10b981;
+  color: #ffffff;
+  border: none;
+  padding: 12px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  width: 100%;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.btn-secondary:hover {
+  background: #059669;
+  transform: translateY(-1px);
+}
+
+/* ===== CONTROLS ===== */
+.controls {
+  display: flex;
+  gap: 14px;
+  margin-bottom: 32px;
+}
+
+select,
+input,
+textarea {
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+  background: #ffffff;
+}
+
+select:focus,
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: #6366f1;
+}
+
+/* ===== GRID ===== */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  margin-bottom: 32px;
+}
+
+/* ===== CARD ===== */
+.card {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 32px;
+  box-shadow:
+    0 10px 25px rgba(0, 0, 0, 0.06),
+    0 4px 10px rgba(0, 0, 0, 0.04);
+}
+
+.card h3 {
+  margin: 0 0 20px 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #111827;
+}
+
+/* ===== CHECKBOX ===== */
+.checkboxes {
+  display: flex;
+  gap: 16px;
+  margin-top: 10px;
+}
+
+.checkboxes label {
+  font-size: 14px;
+  color: #374151;
+}
+
+/* ===== LISTA ===== */
+.lista {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.lista li {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 14px 0;
+  border-bottom: 1px solid #e5e7eb;
+  font-size: 14px;
+}
+
+.lista li:last-child {
+  border-bottom: none;
+}
+
+.lista strong {
+  font-weight: 600;
+  color: #111827;
+}
+
+.lista span {
+  display: block;
+  margin-top: 4px;
+  color: #4b5563;
+  line-height: 1.4;
+}
+
+/* ===== ACTIONS ===== */
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.actions button {
+  border: none;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  background: #e5e7eb;
+  color: #374151;
+  transition: background 0.2s ease;
+}
+
+.actions button:hover {
+  background: #d1d5db;
+}
+
+.actions .danger {
+  background: #ef4444;
+  color: #ffffff;
+}
+
+.actions .danger:hover {
+  background: #dc2626;
+}
+
+/* ===== TEXTAREA (DADOS EM MASSA) ===== */
+textarea {
+  width: 100%;
+  resize: vertical;
+  min-height: 180px;
+  line-height: 1.5;
+}
+
+/* ===== RESPONSIVO ===== */
+@media (max-width: 1100px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    display: none;
+  }
+}
